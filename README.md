@@ -9,7 +9,7 @@ next:
 3. do the same for the settings page
 ```
 
-Reply `1`, `2` or `3` to run one. With the tmux helper, press `Alt+1/2/3` to put it in the prompt box as a draft you can edit.
+Reply `1`, `2` or `3` to run one. With the tmux helper, press `1`, `2` or `3` on an empty prompt box to put it there as a draft you can edit.
 
 Inspired by the Claude Code [`next-steps`](https://github.com/anthropics/claude-plugins-community/tree/main/next-steps) mod. This is a community project, not affiliated with Google or Anthropic.
 
@@ -34,8 +34,8 @@ Then `tmux source-file ~/.tmux.conf` and start `agy` inside tmux.
 
 - The list comes from a rule, so the model may skip it.
 - No buttons, ghost text or dismiss: `agy` plugins cannot draw in the interface.
-- The helper reads the screen. If the latest answer has no list, an older one still on screen is used.
-- `Alt+1/2/3` act only where the pane's command is `agy`; elsewhere the key passes through.
+- The helper reads the screen. It uses only the list from the latest answer.
+- While a list is showing, `1`, `2` or `3` as the first character of a message drafts the suggestion. Type a space first to start with that digit.
 - Suggestions are model output. Read a draft before you press Enter.
 
 ## Test
