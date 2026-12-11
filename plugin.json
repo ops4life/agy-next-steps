@@ -2,6 +2,6 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "next-steps",
   "displayName": "Next Steps",
-  "version": "1.0.1",
-  "description": "Ends answers with up to three likely next prompts. Reply 1, 2 or 3, or use the tmux helper to draft one."
+  "version": "1.0.2",
+  "description": "Ends answers with up to three likely next prompts. Reply 1, 2 or 3 to run one."
 }
