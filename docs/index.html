@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>agy-next-steps: next prompt suggestions for Antigravity CLI</title>
+<meta name="description" content="Free, open source plugin for Antigravity CLI (agy). Each answer ends with up to three likely next prompts. Reply 1, 2 or 3 to run one.">
+<link rel="canonical" href="https://ops4life.github.io/agy-next-steps/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="agy-next-steps: next prompt suggestions for Antigravity CLI">
+<meta property="og:description" content="Free, open source plugin for Antigravity CLI (agy). Each answer ends with up to three likely next prompts. Reply 1, 2 or 3 to run one.">
+<meta property="og:url" content="https://ops4life.github.io/agy-next-steps/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "agy-next-steps", "description": "Free, open source plugin for Antigravity CLI (agy). Each answer ends with up to three likely next prompts. Reply 1, 2 or 3 to run one.", "url": "https://ops4life.github.io/agy-next-steps/", "codeRepository": "https://github.com/ops4life/agy-next-steps", "license": "https://opensource.org/license/mit", "author": {"@type": "Organization", "name": "ops4life", "url": "https://github.com/ops4life"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is agy-next-steps?", "acceptedAnswer": {"@type": "Answer", "text": "A community plugin for Antigravity CLI (agy). It adds one rule that asks the model to end answers with up to three likely next prompts."}}, {"@type": "Question", "name": "How do I run a suggestion?", "acceptedAnswer": {"@type": "Answer", "text": "Type 1, 2 or 3 and press Enter. The suggestion runs at once."}}, {"@type": "Question", "name": "Does it draw buttons or ghost text?", "acceptedAnswer": {"@type": "Answer", "text": "No. agy plugins cannot draw in the interface or write into the prompt box, so the list is plain text in the answer."}}, {"@type": "Question", "name": "Does it make extra model calls?", "acceptedAnswer": {"@type": "Answer", "text": "No. The list is part of the normal answer."}}, {"@type": "Question", "name": "Will the list always appear?", "acceptedAnswer": {"@type": "Answer", "text": "No. It comes from a rule, so the model may skip it. Very short answers and required formats such as JSON are skipped on purpose."}}]}]</script>
+<style>
+:root { color-scheme: light dark; --accent: #1a56db; --box: #f3f4f6; }
+@media (prefers-color-scheme: dark) { :root { --accent: #8ab4f8; --box: #1f2430; } }
+html { touch-action: manipulation; }
+body { font: 17px/1.6 system-ui, sans-serif; max-width: 44rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { font-size: 1.9rem; line-height: 1.25; }
+h2 { margin-top: 2.2rem; }
+a { color: var(--accent); }
+pre { background: var(--box); padding: 1rem; border-radius: 8px; overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+<h1>Next prompt suggestions for Antigravity CLI (agy)</h1>
+<p>Free, open source plugin for Antigravity CLI (agy). Each answer ends with up to three likely next prompts. Reply 1, 2 or 3 to run one.</p>
+<pre><code>next:
+1. run the tests you just wrote
+2. commit and push
+3. do the same for the settings page</code></pre>
+<p><a href="https://github.com/ops4life/agy-next-steps">View agy-next-steps on GitHub</a></p>
+<h2>Install</h2>
+<pre><code>git clone https://github.com/ops4life/agy-next-steps
+agy plugin install ./agy-next-steps</code></pre>
+<p>Start a new <code>agy</code> session afterwards.</p>
+<h2>FAQ</h2>
+<h3>What is agy-next-steps?</h3>
+<p>A community plugin for Antigravity CLI (agy). It adds one rule that asks the model to end answers with up to three likely next prompts.</p>
+<h3>How do I run a suggestion?</h3>
+<p>Type 1, 2 or 3 and press Enter. The suggestion runs at once.</p>
+<h3>Does it draw buttons or ghost text?</h3>
+<p>No. agy plugins cannot draw in the interface or write into the prompt box, so the list is plain text in the answer.</p>
+<h3>Does it make extra model calls?</h3>
+<p>No. The list is part of the normal answer.</p>
+<h3>Will the list always appear?</h3>
+<p>No. It comes from a rule, so the model may skip it. Very short answers and required formats such as JSON are skipped on purpose.</p>
+<h2>Uninstall</h2>
+<pre><code>agy plugin uninstall next-steps</code></pre>
+</main>
+<footer>
+<p>MIT license. A community project by <a href="https://github.com/ops4life">ops4life</a>, not affiliated with Google or Anthropic.
+Inspired by the Claude Code <a href="https://github.com/anthropics/claude-plugins-community/tree/main/next-steps">next-steps</a> mod.</p>
+</footer>
+</body>
+</html>

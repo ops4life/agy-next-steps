@@ -2,6 +2,8 @@
 
 An [Antigravity CLI](https://antigravity.google/docs/cli/headless/) (`agy`) plugin: answers end with up to three likely next prompts.
 
+Website: <https://ops4life.github.io/agy-next-steps/>
+
 ```
 next:
 1. run the tests you just wrote
